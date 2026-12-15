@@ -28,3 +28,8 @@ build-apk: stage-apk
     set -euo pipefail
     staged="$(ls -t _apk/{{app_id}}-*.apk | head -1)"
     ~/docker/files/bin/share "$(pwd)/$staged"
+
+# Wait for the GitHub Actions APK build of the pushed HEAD, save it in _apk/, and share it via Gokapi.
+[linux]
+ci-apk:
+    bash scripts/ci-apk

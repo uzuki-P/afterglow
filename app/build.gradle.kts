@@ -14,8 +14,8 @@ android {
         applicationId = "my.id.uzuki_p.afterglow"
         minSdk = 26
         targetSdk = 36
-        versionCode = 28
-        versionName = "0.12.5"
+        versionCode = 29
+        versionName = "0.12.6"
     }
 
     // Release signing comes from keystore.properties at the repo root (git-ignored).
