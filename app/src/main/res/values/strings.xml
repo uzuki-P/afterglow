@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Afterglow</string>
+    <string name="screen_cover_description">Hides the lock screen flash when Afterglow appears. Afterglow puts up a plain black screen while your screen is off and removes it once the clock is showing. If you enable automatic locking, it also locks the phone after an automatic clock session. It reads nothing on your screen.</string>
+</resources>

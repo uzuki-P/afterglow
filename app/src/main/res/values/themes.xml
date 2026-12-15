@@ -1,0 +1,17 @@
+<resources>
+    <style name="Theme.Afterglow" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+    <style name="Theme.Afterglow.Aod" parent="Theme.Afterglow.AodBase" />
+    <style name="Theme.Afterglow.AodBase">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <!-- No starting window: it would light the panel at normal brightness before the
+             dimmed, black display draws, which shows as a flash right after locking. -->
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:colorBackground">@android:color/black</item>
+    </style>
+</resources>
